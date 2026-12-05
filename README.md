@@ -6,6 +6,26 @@
 
 **Surfboard（冲浪板）** 是一款运行在 **Android** 系统上的代理客户端，采用 **Surge 风格的配置格式**，具体字段和协议以 Surfboard 文档为准；不能假定任意 Surge 完整配置都能无修改导入。
 
+<a name="surfboard-get-subscription-url"></a>
+
+## 获取订阅地址
+
+登录机场用户中心，复制 **Surfboard 或与其兼容的 Surge 格式配置链接**。已有地址可直接[从 URL 导入配置](#surfboard-import-from-url)。
+
+复制地址前可关闭浏览器自动翻译，避免链接被改写。
+
+✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+
+按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
+
+<a name="surfboard-download"></a>
+
+## Surfboard 客户端下载
+
+<img src="https://i.eoht.net/logo/surfboard.webp" alt="" width="28"> [**Surfboard**](https://github.com/getsurfboard/surfboard/releases)
+
+Android 平台代理工具，使用 Surge 风格配置，兼容范围以 Surfboard 文档为准。
+
 支持的代理协议包括：
 
 - Shadowsocks（SS）
@@ -23,35 +43,15 @@
 | 导入格式 | Surfboard 支持的 Surge 风格配置，非 Clash YAML |
 | 权限 | 首次连接允许 VPN；扫描二维码时按需授权相机 |
 
-配置章节与支持字段见 [Surfboard 官方配置说明](https://getsurfboard.com/docs/profile-format/overview/)。向服务商选择 Surfboard/兼容 Surge 的订阅入口，不能只凭“通用订阅”字样判断格式。
-
-<a name="surfboard-download"></a>
-
-## Surfboard 客户端下载
-
-<img src="https://i.eoht.net/logo/surfboard.webp" alt="" width="28"> [**Surfboard**](https://github.com/getsurfboard/surfboard/releases)
-
-Android 平台代理工具，使用 Surge 风格配置，兼容范围以 Surfboard 文档为准。
+配置章节与支持字段见 [Surfboard 官方配置说明](https://getsurfboard.com/docs/profile-format/overview/)。
 
 <a name="surfboard-subscription-setup"></a>
 
 ## Surfboard 添加订阅
 
-<a name="surfboard-get-subscription-url"></a>
-
-### 获取订阅地址
-
-✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
-
-按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
-
-登录机场官网后台，复制 **订阅链接**。
-
-> ⚠️ 建议关闭浏览器自动翻译功能，避免订阅链接被错误处理。
-
 <a name="surfboard-add-profile"></a>
 
-## 添加配置文件
+### 添加配置文件
 
 点击软件主界面底部 **「配置」** 选项卡，点击右下角 **➕**，可看到以下四种导入方式：
 
